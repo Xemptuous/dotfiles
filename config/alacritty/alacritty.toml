@@ -1,7 +1,9 @@
 [general]
 live_config_reload = true
 import = [
-    "~/.config/alacritty/themes/catppuccin_mocha.toml"
+    "~/.config/alacritty/themes/selenized-dark.toml"
+    # "~/.config/alacritty/themes/moonfly.toml"
+    # "~/.config/alacritty/themes/catppuccin_latte.toml"
 ]
 
 [keyboard]
@@ -10,6 +12,7 @@ bindings = [
     { key = "k", mods = "Control|Shift", action = "ScrollHalfPageUp"},
     { key = "j", mods = "Control", action = "ScrollLineDown"},
     { key = "j", mods = "Control|Shift", action = "ScrollHalfPageDown"},
+    { key = "n", mods = "Control|Shift", action = "SpawnNewInstance"}
 ]
 
 [env]
@@ -24,24 +27,15 @@ opacity = 1.0
 history = 100000
 
 [font]
-# normal = { family = "Commit Mono Nerd Font", style = "Regular"}
-# bold = { family = "Commit Mono Nerd Font", style = "Bold"}
-# italic = { family = "Commit Mono Nerd Font", style = "Italic"}
-# bold_italic = { family = "Commit Mono Nerd Font", style = "Bold Italic"}
-# offset = { x = 0, y = 1}
-# size = 10.0
-
-normal = { family = "TX-02", style = "Regular"}
+normal = { family = "TX-02", style = "Light"}
 bold = { family = "TX-02", style = "Bold"}
-italic = { family = "TX-02", style = "Oblique"}
+italic = { family = "TX-02", style = "Light Oblique"}
 bold_italic = { family = "TX-02", style = "Bold Oblique"}
+
+# normal = { family = "TX-02", style = "Light"}
+# bold = { family = "TX-02", style = "SemiBold"}
+# italic = { family = "TX-02", style = "Light Oblique"}
+# bold_italic = { family = "TX-02", style = "Bold Oblique"}
+
 size = 10.0
 offset = { x = 0, y = 0}
-
-# normal = { family = "MesloLGSDZ Nerd Font", style = "Regular"}
-# bold = { family = "MesloLGSDZ Nerd Font", style = "Bold"}
-# italic = { family = "MesloLGSDZ Nerd Font", style = "Italic"}
-# bold_italic = { family = "MesloLGSDZ Nerd Font", style = "Bold Italic"}
-# size = 10.0
-# offset = { x = 0, y = -3}
-

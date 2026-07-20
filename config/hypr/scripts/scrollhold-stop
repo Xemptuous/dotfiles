@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+dir="${1:-down}"
+pidfile="/tmp/hypr-scrollhold-${dir}.pid"
+
+if [[ -f "$pidfile" ]]; then
+  kill "$(cat "$pidfile")" 2>/dev/null || true
+  rm -f "$pidfile"
+fi
+

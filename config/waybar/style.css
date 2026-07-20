@@ -1,9 +1,11 @@
+/* @import "nvim.css"; */
 @import "selenized.css";
-/* @import "frappe.css"; */
 
 * {
-  font-size: 13px;
-  font-family: Hack Nerd Font;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+  font-family: TX-02;
 }
 
 window#waybar {
@@ -13,34 +15,21 @@ window#waybar {
 
 
 #clock,
-#wireplumber,
 #pulseaudio,
 #memory,
-#custom-vpn,
 #network,
 #temperature,
 #cpu,
-#battery,
+/* #battery, */
 #disk,
-#gpu,
 #tray {
   background: @crust;
   /* background: @base; */
   /* background: transparent; */
   /* background: rgba(0, 0, 0, 0.2); */
   border-radius: 0rem;
-  margin: 5px 10px;
+  /* margin: 5px 10px; */
   padding: 0rem 1rem;
-}
-
-#tray menu {
-  background-color: @crustopaque;
-  color: @text;
-}
-
-#tray menu menuitem:hover {
-  background-color: @surface0opaque;
-  color: @text;
 }
 
 tooltip {
@@ -53,7 +42,7 @@ tooltip {
 #workspaces {
   background: transparent;
   border-radius: 1rem;
-  margin: 5px 5px;
+  /* margin: 5px 5px; */
   padding: 0rem 0rem;
 }
 
@@ -75,10 +64,8 @@ tooltip {
   color: @subtext1;
 }
 
-#wireplumber,
 #pulseaudio {
   color: #268bd2;
-  border-radius: 1rem 0 0 1rem;
 }
 
 #memory {
@@ -87,7 +74,7 @@ tooltip {
 
 #cpu {
   color: @blue;
-  border-radius: 0rem 0 0 0rem;
+  border-radius: 1rem 0 0 1rem;
 }
 
 
@@ -100,17 +87,15 @@ tooltip {
 }
 
 #battery {
-  color: #859900;
-}
-
-#custom-vpn {
-  color: @blue;
-  border-radius: 0 1rem 1rem 1;
+  color: @yellow;
+  border-radius: 0 1rem 1rem 0;
+  /* margin: 5px 10px; */
+  padding: 0rem 1rem;
 }
 
 #network {
   color: @sky;
-  border-radius: 0 0rem 0rem 0;
+  border-radius: 0;
 }
 
 #network.disabled,
@@ -122,29 +107,22 @@ tooltip {
   color: @green;
 }
 
-#gpu {
-  color: @red;
-}
-
 #clock {
   border-radius: 1rem;
 }
 
 #tray,
 #clock,
-#wireplumber,
 #pulseaudio,
 #memory,
 #cpu,
 #temperature,
-#custom-vpn,
 #network,
 #battery,
-#disk,
-#gpu {
-  background-color: @crustopaque;
+#disk {
+  background-color: @mantle;
   padding: 0 1rem;
-  margin: 5px 0;
+  /* margin: 5px 0; */
 }
 
 #tray {

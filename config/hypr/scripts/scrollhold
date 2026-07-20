@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+dir="${1:-down}" # up|down|left|right
+pidfile="/tmp/hypr-scrollhold-${dir}.pid"
+
+case "$dir" in
+  up)    dx=0;  dy=-5 ;;
+  down)  dx=0;  dy=5  ;;
+  left)  dx=-5; dy=0  ;;
+  right) dx=5; dy=0   ;;
+  *) exit 2 ;;
+esac
+
+# start loop
+( while true; do
+    wlrctl pointer scroll "$dy" "$dx"
+    sleep 0.02
+  done ) &
+echo $! > "$pidfile"
+disown
+
