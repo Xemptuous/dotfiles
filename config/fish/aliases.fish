@@ -1,11 +1,11 @@
 # eza
-alias l="eza -1 --icons --color=always $argv"
+alias l="eza -1 --icons --color=always --group-directories-first $argv"
 alias ls="eza --icons --color=always $argv"
 alias la="eza -a --icons --color=always $argv"
 alias lc="eza -1 --icons=never --color=never $argv"
 alias lca="eza -1a --icons=never --color=never $argv"
 alias ld="eza -D --icons --color=always $argv"
-alias ll="eza -l --icons --git --color=always --no-user --time-style long-iso $argv"
+alias ll="eza -l --icons --git --color=always --no-user --time-style long-iso --group-directories-first $argv"
 alias lla="eza -lam --icons --git --color=always --time-style long-iso $argv"
 alias lS="eza -las size --icons --git --color=always --no-user --time-style long-iso --total-size $argv"
 alias lSd="eza -lDas size --icons --git --color=always --no-user --time-style long-iso --total-size $argv"
@@ -43,6 +43,7 @@ alias nv="nvim $argv"
 alias nvi="nvim -u $HOME/.config/nvim/vi.lua $argv"
 alias nvdb="nvim '+:DBUI'"
 alias nvsql="nvim '+:SQLua'"
+alias nvcsv="nvim '+:CsvViewEnable display_mode=border header_lnum=1'"
 alias nvdbee="nvim '+:lua require(\"dbee\").open()'"
 alias vi="nvim --clean $argv"
 alias nvs="nvim -u $HOME/.config/nvim/simple.lua $argv"
@@ -50,6 +51,8 @@ alias hx="helix"
 
 alias zj="zellij"
 alias rs="rust-script"
+
+alias cd='z'
 
 alias gs="git status --short"
 # Git
@@ -85,6 +88,8 @@ alias gcsm="git commit --signoff --message"
 alias gc="git commit --verbose"
 alias gca="git commit --verbose --all"
 
+alias pdf="zathura $argv"
+
 alias tard="tar_peek $argv"
 alias open="xdg-open $argv"
 alias draw="rnote"
@@ -101,9 +106,38 @@ function alm
         alm:/var/www/alm/analytics-and-reporting /mnt/alm/ &
 end
 
+function psyera-sshfs
+    sshfs \
+        -o auto_unmount \
+        -o auto_cache \
+        -F $HOME/.ssh/config \
+        psyera-ec2:/ /mnt/psyera-ec2/ &
+end
+
 function vm
     sudo systemctl start libvirtd.service && sudo virsh net-start default 2&>/dev/null
     nohup virt-manager 2&>/dev/null &
     # sudo systemctl start libvirtd.service && sudo virsh net-start default 2&>/dev/null
     # sudo virsh --connect qemu:///system start $argv[1]
+end
+
+function llm
+    set running (ollama ps | awk 'NR == 2 {print $1}')
+    if test -n "$running"
+        ollama stop $running
+    end
+    switch $argv[1]
+        # case deepseek-coder
+        #     ollama run deepseek-coder-v2:16b-lite-base-q8_0 &
+        case qwen2.5-coder
+            ollama run qwen2.5-coder:1.5b-base-4_K_M &
+            # case qwen3
+            #     ollama run qwen2.5-coder:14b-base-q8_0 &
+            # case gemma3
+            #     ollama run gemma3:27b &
+        case '*'
+            if test -n "$argv"
+                ollama run $argv[1] &
+            end
+    end
 end

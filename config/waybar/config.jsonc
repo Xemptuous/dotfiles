@@ -44,7 +44,9 @@
       "class<org.qutebrowser.qutebrowser>": "",
       "class<Alacritty> title<.*nv.*": "",
       "class<Foot> title<.*nv.*": "",
-      "class<steam>": ""
+      "class<steam>": "",
+      "class<Proton Pass>": "",
+      "title<aerc>": "󰇮"
     }
   },
   "sway/workspaces": {

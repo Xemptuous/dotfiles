@@ -1,0 +1,228 @@
+# Selenized Dark for Helix
+# Palette: Jan Warchol's Selenized Dark, via tinted-theming/tinted-vim.
+# Syntax mappings follow the supplied Neovim Tree-sitter theme as closely as
+# Helix's theme scopes permit.
+
+# Syntax -----------------------------------------------------------------------
+
+"attribute" = "cyan"
+"type" = "yellow"
+"type.builtin" = { fg = "yellow", modifiers = ["italic"] }
+"type.parameter" = "fg"
+"type.enum.variant" = "orange"
+"constructor" = { fg = "blue", modifiers = ["bold"] }
+
+"constant" = "orange"
+"constant.builtin" = { fg = "orange", modifiers = ["italic"] }
+"constant.builtin.boolean" = "orange"
+"constant.character" = "cyan"
+"constant.character.escape" = { fg = "yellow", modifiers = ["italic"] }
+"constant.numeric" = "orange"
+"constant.numeric.integer" = "orange"
+"constant.numeric.float" = "orange"
+
+"string" = { fg = "green", modifiers = ["italic"] }
+"string.regexp" = { fg = "yellow", modifiers = ["italic"] }
+"string.special" = { fg = "yellow", modifiers = ["italic"] }
+"string.special.path" = { fg = "blue", modifiers = ["italic"] }
+"string.special.url" = { fg = "red", modifiers = ["italic", "underlined"] }
+"string.special.symbol" = { fg = "yellow", modifiers = ["italic"] }
+
+"comment" = { fg = "muted", modifiers = ["italic"] }
+"comment.line.documentation" = { fg = "muted", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "muted", modifiers = ["italic"] }
+"comment.unused" = { fg = "muted", modifiers = ["italic", "dim"] }
+
+"variable" = "fg"
+"variable.builtin" = { fg = "fg", modifiers = ["italic"] }
+"variable.parameter" = "fg"
+"variable.other.member" = "muted-bright"
+"variable.other.member.private" = "muted-bright"
+
+"label" = "orange"
+
+"punctuation" = "fg"
+"punctuation.delimiter" = "fg"
+"punctuation.bracket" = "fg"
+"punctuation.special" = "cyan"
+
+"keyword" = { fg = "violet", modifiers = ["bold"] }
+"keyword.control" = "violet"
+"keyword.control.conditional" = "violet"
+"keyword.control.repeat" = "violet"
+"keyword.control.import" = { fg = "violet", modifiers = ["italic"] }
+"keyword.control.return" = "violet"
+"keyword.control.exception" = "violet"
+"keyword.operator" = "cyan"
+"keyword.directive" = "cyan"
+"keyword.function" = "violet"
+"keyword.storage" = "yellow"
+"keyword.storage.type" = "yellow"
+"keyword.storage.modifier" = "violet"
+
+"operator" = "cyan"
+
+"function" = "blue-bright"
+"function.builtin" = { fg = "blue-bright", modifiers = ["italic"] }
+"function.method" = "blue"
+"function.method.private" = "blue"
+"function.macro" = "cyan"
+"function.special" = "cyan"
+
+"tag" = "orange"
+"tag.builtin" = { fg = "orange", modifiers = ["italic"] }
+"namespace" = "fg"
+"special" = "cyan"
+
+# Markup -----------------------------------------------------------------------
+
+"markup.heading" = "blue"
+"markup.heading.marker" = "blue"
+"markup.heading.1" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.4" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.5" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.6" = { fg = "blue", modifiers = ["bold"] }
+
+"markup.list" = "yellow"
+"markup.list.unnumbered" = "yellow"
+"markup.list.numbered" = "yellow"
+"markup.list.checked" = "green"
+"markup.list.unchecked" = "red"
+
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+
+"markup.link" = "red"
+"markup.link.url" = { fg = "fg", modifiers = ["underlined"] }
+"markup.link.label" = "red"
+"markup.link.text" = "red"
+
+"markup.quote" = { fg = "green", modifiers = ["italic"] }
+"markup.raw" = "muted-bright"
+"markup.raw.inline" = "muted-bright"
+"markup.raw.block" = "fg"
+
+# Diffs ------------------------------------------------------------------------
+
+"diff.plus" = { fg = "green", modifiers = ["italic"] }
+"diff.plus.gutter" = "green"
+"diff.minus" = { fg = "red", modifiers = ["italic"] }
+"diff.minus.gutter" = "red"
+"diff.delta" = { fg = "blue", modifiers = ["italic"] }
+"diff.delta.gutter" = "blue"
+"diff.delta.moved" = "violet"
+"diff.delta.conflict" = "orange"
+
+# Interface --------------------------------------------------------------------
+
+"ui.background" = { fg = "fg", bg = "bg" }
+"ui.background.separator" = { fg = "bg-highlight" }
+
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "fg-bright", bg = "bg-highlight" }
+"ui.text.inactive" = "muted"
+"ui.text.info" = "cyan"
+"ui.text.directory" = "blue"
+
+"ui.cursor" = { modifiers = ["reversed"] }
+"ui.cursor.normal" = { modifiers = ["reversed"] }
+"ui.cursor.insert" = { fg = "bg", bg = "fg-bright" }
+"ui.cursor.select" = { fg = "bg", bg = "cyan" }
+"ui.cursor.primary" = { modifiers = ["reversed"] }
+"ui.cursor.primary.normal" = { modifiers = ["reversed"] }
+"ui.cursor.primary.insert" = { fg = "bg", bg = "fg-bright" }
+"ui.cursor.primary.select" = { fg = "bg", bg = "cyan" }
+"ui.cursor.match" = { fg = "fg-bright", modifiers = ["bold"] }
+
+"ui.gutter" = { fg = "muted", bg = "bg" }
+"ui.gutter.selected" = { fg = "muted-bright", bg = "bg" }
+"ui.linenr" = "muted"
+"ui.linenr.selected" = { fg = "muted-bright", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "muted-bright", bg = "bg-alt" }
+"ui.statusline.inactive" = { fg = "muted", bg = "bg-alt" }
+"ui.statusline.normal" = { fg = "bg", bg = "blue", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "violet", modifiers = ["bold"] }
+"ui.statusline.separator" = "bg-highlight"
+
+"ui.bufferline" = { fg = "muted", bg = "bg-alt" }
+"ui.bufferline.active" = { fg = "bg-alt", bg = "muted-bright" }
+"ui.bufferline.background" = { bg = "bg-alt" }
+
+"ui.popup" = { fg = "fg-bright", bg = "bg-alt" }
+"ui.popup.info" = { fg = "fg", bg = "bg-alt" }
+"ui.help" = { fg = "fg-bright", bg = "bg-alt" }
+"ui.window" = "bg-alt"
+
+"ui.picker.header" = { fg = "fg", bg = "bg-alt" }
+"ui.picker.header.column" = "muted"
+"ui.picker.header.column.active" = { fg = "cyan", modifiers = ["bold"] }
+
+"ui.menu" = { fg = "fg", bg = "bg-alt" }
+"ui.menu.selected" = { fg = "fg-bright", bg = "bg-highlight" }
+"ui.menu.scroll" = { fg = "muted-bright", bg = "muted" }
+
+"ui.selection" = { bg = "bg-highlight" }
+"ui.selection.primary" = { bg = "bg-highlight" }
+"ui.highlight" = { bg = "bg-alt" }
+"ui.highlight.frameline" = { bg = "bg-highlight" }
+"ui.cursorline.primary" = { bg = "bg-alt" }
+"ui.cursorline.secondary" = { bg = "bg-alt" }
+"ui.cursorcolumn.primary" = { bg = "bg-alt" }
+"ui.cursorcolumn.secondary" = { bg = "bg-alt" }
+
+"ui.virtual" = "muted"
+"ui.virtual.ruler" = { bg = "bg-alt" }
+"ui.virtual.whitespace" = "muted"
+"ui.virtual.indent-guide" = "bg-highlight"
+"ui.virtual.inlay-hint" = { fg = "muted", modifiers = ["italic"] }
+"ui.virtual.inlay-hint.parameter" = { fg = "muted", modifiers = ["italic"] }
+"ui.virtual.inlay-hint.type" = { fg = "muted-bright", modifiers = ["italic"] }
+"ui.virtual.wrap" = "muted"
+"ui.virtual.jump-label" = { fg = "yellow", modifiers = ["bold"] }
+
+"ui.debug.breakpoint" = "red"
+"ui.debug.active" = "yellow"
+
+# Diagnostics ------------------------------------------------------------------
+
+"error" = "red"
+"warning" = "orange"
+"info" = "cyan"
+"hint" = "blue"
+
+"diagnostic" = { underline = { color = "muted", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.info" = { underline = { color = "cyan", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "orange", style = "curl" } }
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.unnecessary" = { fg = "muted", modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+"tabstop" = { bg = "bg-highlight", modifiers = ["italic"] }
+
+[palette]
+bg = "#103c48"
+bg-alt = "#184956"
+bg-highlight = "#2d5b69"
+
+muted = "#72898f"
+muted-bright = "#72898f"
+fg = "#adbcbc"
+fg-bright = "#cad8d9"
+
+red = "#fa5750"
+orange = "#ed8649"
+yellow = "#dbb32d"
+green = "#75b938"
+cyan = "#41c7b9"
+blue = "#4695f7"
+violet = "#af88eb"
+magenta = "#f275be"
+
+blue-bright = "#4695f7"
+

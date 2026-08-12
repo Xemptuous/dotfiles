@@ -1,0 +1,33 @@
+@define-color rosewater #ff91c1;
+@define-color flamingo #f16da6;
+@define-color pink #ff7eb6;
+@define-color mauve #be95ff;
+@define-color red #ee5396;
+@define-color maroon #ca4780;
+@define-color peach #3ddbd9;
+@define-color yellow #08bdba;
+@define-color green #25be6a;
+@define-color teal #2dc7c4;
+@define-color sky #52bdff;
+@define-color sapphire #33b1ff;
+@define-color blue #78a9ff;
+@define-color lavender #8cb6ff;
+
+@define-color text #f2f4f8;
+@define-color subtext1 #dfdfe0;
+@define-color subtext0 #b6b8bb;
+@define-color overlay2 #7b7c7e;
+@define-color overlay1 #646465;
+@define-color overlay0 #525253;
+
+@define-color surface2 #535353;
+@define-color surface1 #353535;
+@define-color surface0 #252525;
+
+@define-color base #161616;
+@define-color mantle #0c0c0c;
+@define-color crust #0c0c0c;
+
+@define-color surface0opaque rgba(37, 37, 37, 0.4);
+@define-color baseopaque rgba(22, 22, 22, 0.4);
+@define-color crustopaque rgba(12, 12, 12, 0.4);

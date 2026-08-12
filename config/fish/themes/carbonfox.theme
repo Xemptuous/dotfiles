@@ -1,0 +1,52 @@
+# name: 'Carbonfox'
+# url: 'https://github.com/EdenEast/nightfox.nvim'
+# preferred_background: 161616
+
+fish_color_normal f2f4f8
+fish_color_command 78a9ff
+fish_color_param dfdfe0
+fish_color_keyword ee5396
+fish_color_quote 25be6a
+fish_color_redirection be95ff
+fish_color_end 33b1ff
+fish_color_comment 7b7c7e
+fish_color_error ee5396
+fish_color_gray 525253
+
+fish_color_selection --background=2a2a2a
+fish_color_search_match --background=353535
+
+fish_color_option 25be6a
+fish_color_operator be95ff
+fish_color_escape 3ddbd9
+fish_color_autosuggestion 525253
+fish_color_cancel ee5396
+
+fish_color_cwd 33b1ff
+fish_color_cwd_root ee5396
+
+fish_color_user 3ddbd9
+fish_color_host 78a9ff
+fish_color_host_remote 25be6a
+fish_color_status ee5396
+
+# Valid paths, e.g. `cd ~/projects`
+fish_color_valid_path 33b1ff --underline
+
+fish_color_history_current --bold
+
+fish_pager_color_background
+fish_pager_color_completion f2f4f8
+fish_pager_color_description 7b7c7e
+fish_pager_color_prefix be95ff
+fish_pager_color_progress 525253
+
+fish_pager_color_secondary_background
+fish_pager_color_secondary_completion
+fish_pager_color_secondary_description
+fish_pager_color_secondary_prefix
+
+fish_pager_color_selected_background
+fish_pager_color_selected_completion
+fish_pager_color_selected_description
+fish_pager_color_selected_prefix
