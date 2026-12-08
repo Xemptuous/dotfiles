@@ -49,7 +49,9 @@ down = "jump_view_down"
 up = "jump_view_up"
 right = "jump_view_right"
 
-s = "goto_word"
+s = "select_regex"
+f = "goto_word"
+
 # Quick iteration on config changes
 # C-o = ":config-open"
 # C-r = ":config-reload"
@@ -157,10 +159,10 @@ esc = ["collapse_selection", "normal_mode"]
 0 = "goto_line_start"
 "$" = "goto_line_end"
 "^" = "goto_first_nonwhitespace"
-G = "goto_file_end"
+G = "extend_to_file_end"
 D = ["extend_to_line_bounds", "delete_selection", "normal_mode"]
 C = ["goto_line_start", "extend_to_line_bounds", "change_selection"]
-"%" = "match_brackets"
+# "%" = "match_brackets"
 S = "surround_add" # Basically 99% of what I use vim-surround for
 u = ["switch_to_lowercase", "collapse_selection", "normal_mode"]
 U = ["switch_to_uppercase", "collapse_selection", "normal_mode"]
