@@ -1,21 +1,20 @@
 [general]
 live_config_reload = true
-import = [
-    "~/.config/alacritty/themes/carbonfox.toml"
-]
+import = ["~/.config/alacritty/themes/selenized-dark.toml"]
+# import = ["~/.config/alacritty/themes/carbonfox.toml"]
 
 [keyboard]
 bindings = [
-    { key = "k", mods = "Control", action = "ScrollLineUp"},
-    { key = "k", mods = "Control|Shift", action = "ScrollHalfPageUp"},
-    { key = "j", mods = "Control", action = "ScrollLineDown"},
-    { key = "j", mods = "Control|Shift", action = "ScrollHalfPageDown"},
-    { key = "n", mods = "Control|Shift", action = "SpawnNewInstance"}
+  { key = "k", mods = "Control", action = "ScrollLineUp" },
+  { key = "k", mods = "Control|Shift", action = "ScrollHalfPageUp" },
+  { key = "j", mods = "Control", action = "ScrollLineDown" },
+  { key = "j", mods = "Control|Shift", action = "ScrollHalfPageDown" },
+  { key = "n", mods = "Control|Shift", action = "SpawnNewInstance" },
 ]
 
 [env]
-TERM="xterm-256color"
-fish_vi_force_cursor="1"
+TERM = "xterm-256color"
+fish_vi_force_cursor = "1"
 
 [window]
 decorations = "None"
@@ -25,10 +24,10 @@ opacity = 1.0
 history = 100000
 
 [font]
-normal = { family = "TX-02", style = "Light"}
-bold = { family = "TX-02", style = "Bold"}
-italic = { family = "TX-02", style = "Light Oblique"}
-bold_italic = { family = "TX-02", style = "Bold Oblique"}
+normal = { family = "TX-02", style = "Regular" }
+bold = { family = "TX-02", style = "Bold" }
+italic = { family = "TX-02", style = "Light Oblique" }
+bold_italic = { family = "TX-02", style = "Bold Oblique" }
 
 # normal = { family = "TX-02", style = "Light"}
 # bold = { family = "TX-02", style = "SemiBold"}
@@ -36,4 +35,4 @@ bold_italic = { family = "TX-02", style = "Bold Oblique"}
 # bold_italic = { family = "TX-02", style = "Bold Oblique"}
 
 size = 10.0
-offset = { x = 0, y = 0}
+offset = { x = 0, y = 0 }

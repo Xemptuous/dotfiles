@@ -1,0 +1,156 @@
+# Selenized Light for Helix — unofficial adaptation
+# Palette by Jan Warchol: https://github.com/jan-warchol/selenized
+# Canonical sRGB: https://github.com/jan-warchol/selenized/blob/master/the-values.md
+# Syntax reference: upstream Vim theme; Helix-specific roles are adaptations.
+# All four variants share the same scope mappings.
+
+# Syntax — upstream Vim roles, adapted to Tree-sitter
+"attribute" = "orange"
+"type" = "green"
+"type.parameter" = "green"
+"type.enum.variant" = "cyan"
+"constructor" = "green"
+"constant" = "cyan"
+"constant.character.escape" = "red"
+"string" = "cyan"
+"string.regexp" = "cyan"
+"string.special" = "red"
+"string.special.path" = "cyan"
+"string.special.url" = { fg = "violet", underline = { style = "line" } }
+"comment" = { fg = "dim_0", modifiers = ["italic"] }
+"comment.unused" = { fg = "dim_0", modifiers = ["italic"] }
+# Neutral ordinary identifiers and punctuation reduce visual noise in Helix.
+"variable" = "fg_0"
+"variable.builtin" = "br_blue"
+"variable.parameter" = "fg_0"
+"variable.other.member" = "fg_0"
+"label" = "br_yellow"
+"punctuation" = "fg_0"
+"punctuation.special" = "red"
+"keyword" = "br_yellow"
+"keyword.control.import" = "orange"
+"keyword.directive" = "orange"
+"keyword.storage" = "green"
+"operator" = "br_yellow"
+"function" = "br_blue"
+"function.macro" = "orange"
+"function.special" = "orange"
+"tag" = "red"
+"namespace" = "fg_0"
+"special" = "red"
+
+# Markup
+"markup.heading" = { fg = "br_blue", modifiers = ["bold"] }
+"markup.heading.marker" = "dim_0"
+"markup.list" = "br_yellow"
+"markup.list.checked" = "green"
+"markup.list.unchecked" = "dim_0"
+"markup.bold" = { fg = "fg_1", modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link" = "br_blue"
+"markup.link.url" = { fg = "violet", underline = { style = "line" } }
+"markup.quote" = { fg = "dim_0", modifiers = ["italic"] }
+"markup.raw" = "cyan"
+"markup.normal.completion" = "fg_0"
+"markup.normal.hover" = "fg_0"
+
+# Diff
+"diff.plus" = "green"
+"diff.minus" = "red"
+"diff.delta" = "br_yellow"
+"diff.delta.moved" = "violet"
+"diff.delta.conflict" = "orange"
+
+# Interface
+"ui.background" = { fg = "fg_0", bg = "bg_0" }
+"ui.background.separator" = "bg_2"
+"ui.text" = "fg_0"
+"ui.text.focus" = { fg = "fg_1", bg = "bg_2" }
+"ui.text.inactive" = "dim_0"
+"ui.text.info" = "br_blue"
+"ui.text.directory" = "br_blue"
+"ui.cursor" = { fg = "bg_0", bg = "fg_1" }
+"ui.cursor.primary" = { fg = "bg_0", bg = "fg_1" }
+"ui.cursor.select" = { fg = "bg_0", bg = "br_blue" }
+"ui.cursor.primary.select" = { fg = "bg_0", bg = "br_blue" }
+"ui.cursor.match" = { fg = "br_yellow", bg = "bg_2", modifiers = ["bold"] }
+"ui.gutter" = { bg = "bg_0" }
+"ui.gutter.selected" = { bg = "bg_1" }
+"ui.linenr" = "dim_0"
+"ui.linenr.selected" = { fg = "fg_1", modifiers = ["bold"] }
+"ui.statusline" = { fg = "fg_1", bg = "bg_1" }
+"ui.statusline.inactive" = { fg = "dim_0", bg = "bg_1" }
+"ui.statusline.normal" = { fg = "bg_0", bg = "fg_1", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg_0", bg = "br_green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg_0", bg = "br_blue", modifiers = ["bold"] }
+"ui.statusline.separator" = "bg_2"
+"ui.bufferline" = { fg = "dim_0", bg = "bg_1" }
+"ui.bufferline.active" = { fg = "fg_1", bg = "bg_2", modifiers = ["bold"] }
+"ui.bufferline.background" = { bg = "bg_1" }
+"ui.popup" = { fg = "fg_0", bg = "bg_1" }
+"ui.popup.info" = { fg = "fg_0", bg = "bg_1" }
+"ui.help" = { fg = "fg_0", bg = "bg_1" }
+"ui.window" = "bg_2"
+"ui.picker.header" = { fg = "fg_0", bg = "bg_1" }
+"ui.picker.header.column" = "dim_0"
+"ui.picker.header.column.active" = { fg = "fg_1", modifiers = ["bold"] }
+"ui.menu" = { fg = "fg_0", bg = "bg_1" }
+"ui.menu.selected" = { fg = "fg_1", bg = "bg_2" }
+"ui.menu.scroll" = { fg = "dim_0", bg = "bg_2" }
+# Background-only selections preserve syntax colors.
+"ui.selection" = { bg = "bg_2" }
+"ui.selection.primary" = { bg = "bg_2" }
+"ui.highlight" = { bg = "bg_2" }
+"ui.highlight.frameline" = { bg = "bg_2" }
+"ui.cursorline.primary" = { bg = "bg_1" }
+"ui.cursorline.secondary" = { bg = "bg_1" }
+"ui.cursorcolumn.primary" = { bg = "bg_1" }
+"ui.cursorcolumn.secondary" = { bg = "bg_1" }
+"ui.virtual" = "dim_0"
+"ui.virtual.ruler" = { bg = "bg_2" }
+"ui.virtual.whitespace" = "bg_2"
+"ui.virtual.indent-guide" = "bg_2"
+"ui.virtual.inlay-hint" = { fg = "dim_0", modifiers = ["italic"] }
+"ui.virtual.wrap" = "dim_0"
+"ui.virtual.jump-label" = { fg = "magenta", modifiers = ["bold"] }
+"ui.debug.breakpoint" = "red"
+"ui.debug.active" = "br_yellow"
+
+# Diagnostics
+"error" = { fg = "red", modifiers = ["bold"] }
+"warning" = "orange"
+"info" = "br_blue"
+"hint" = "cyan"
+"diagnostic" = { underline = { color = "dim_0", style = "curl" } }
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "orange", style = "curl" } }
+"diagnostic.info" = { underline = { color = "br_blue", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "cyan", style = "curl" } }
+"diagnostic.unnecessary" = { fg = "dim_0" }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+"tabstop" = { bg = "bg_2" }
+
+[palette]
+bg_0 = "#fbf3db"
+bg_1 = "#ece3cc"
+bg_2 = "#d5cdb6"
+dim_0 = "#909995"
+fg_0 = "#53676d"
+fg_1 = "#3a4d53"
+red = "#d2212d"
+green = "#489100"
+yellow = "#ad8900"
+blue = "#0072d4"
+magenta = "#ca4898"
+cyan = "#009c8f"
+orange = "#c25d1e"
+violet = "#8762c6"
+br_red = "#cc1729"
+br_green = "#428b00"
+br_yellow = "#a78300"
+br_blue = "#006dce"
+br_magenta = "#c44392"
+br_cyan = "#00978a"
+br_orange = "#bc5819"
+br_violet = "#825dc0"

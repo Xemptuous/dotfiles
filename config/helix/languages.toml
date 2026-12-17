@@ -1,49 +1,54 @@
 [[language]]
 name = "cpp"
-auto-format = true
-formatter = {command = "clang-format", args = ["--style=file:/home/xempt/.config/clangd/.clang-format"]}
+formatter = { command = "clang-format", args = [
+  "--style=file:/home/xempt/.config/clangd/.clang-format",
+] }
 language-servers = ["clangd"]
 
-[language-server.clangd]
-config = { "clangd.fallbackFlags" = ["-std=c++20"]}
-auto-format = true
-args = [
-    "--fallback-style=LLVM",
-    "--background-index",
-    "--clang-tidy",
-    "--completion-style=detailed",
-    "--header-insertion=never"
-]
+[[language]]
+name = "tsx"
+formatter = { command = "oxfmt", args = ["--stdin-filepath", "%{buffer_name}"] }
+
+[[language]]
+name = "sql"
+formatter = { command = "sqlfluff", args = ["format", "-"] }
+
+[[language]]
+name = "toml"
+formatter = { command = "taplo", args = ["fmt", "-"] }
+
+[[language]]
+name = "json"
+formatter = { command = "deno", args = ["fmt", "-", "--ext", "json"] }
 
 [[language]]
 name = "python"
 language-servers = ["pyrefly"]
-auto-format = true
 
-[language.formatter]
-command = "sh"
+
+[language-server.clangd]
+config = { "clangd.fallbackFlags" = ["-std=c++20"] }
+auto-format = true
 args = [
-  "-c",
-  "black --quiet --line-length=88 - | isort -"
+  "--fallback-style=LLVM",
+  "--background-index",
+  "--clang-tidy",
+  "--completion-style=detailed",
+  "--header-insertion=never",
 ]
+
+# [language.formatter]
+# command = "sh"
+# args = [
+#   "-c",
+#   "black --quiet --line-length=88 - | isort -"
+# ]
 
 [language-server.ruff]
 command = "ruff-lsp"
 
 [language-server.ruff.config]
-settings = {args = []}
-
-[language-server.pyright]
-command = "pyright-langserver"
-args = ["--stdio"]
-
-[language-server.pyright.config]
-config.reportMissingtypeStubs = false
-
-[language-server.pyright.config.python.analysis]
-typeCheckingMode = "basic"
-autoImportCompletions = true
-
+settings = { args = [] }
 
 [language-server.rust-analyzer]
 command = "rust-analyzer"

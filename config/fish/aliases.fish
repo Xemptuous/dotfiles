@@ -7,12 +7,14 @@ alias lca="eza -1a --icons=never --color=never $argv"
 alias ld="eza -D --icons --color=always $argv"
 alias ll="eza -l --icons --git --color=always --no-user --time-style long-iso --group-directories-first $argv"
 alias lla="eza -lam --icons --git --color=always --time-style long-iso $argv"
+alias lsc="eza -la --loc --header"
 alias lS="eza -las size --icons --git --color=always --no-user --time-style long-iso --total-size $argv"
 alias lSd="eza -lDas size --icons --git --color=always --no-user --time-style long-iso --total-size $argv"
 alias l2="eza -TL 2 --icons --git --color=always --no-user --time-style long-iso $argv"
 alias l3="eza -TL 3 --icons --git --color=always --no-user --time-style long-iso $argv"
 
 alias pacman="sudo pacman"
+alias sql="sabiql"
 
 # bat
 alias cat="bat --style=plain --paging=never $argv"
@@ -140,4 +142,12 @@ function llm
                 ollama run $argv[1] &
             end
     end
+end
+
+function enable_laptop_monitor
+    hyprctl eval 'hl.monitor({output="eDP-1", disabled = false})'
+end
+
+function disable_laptop_monitor
+    hyprctl eval 'hl.monitor({output="eDP-1", disabled = true})'
 end

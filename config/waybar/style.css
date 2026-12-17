@@ -1,4 +1,4 @@
-@import "carbonfox.css";
+@import "selenized-dark.css";
 
 * {
   padding: 0;
@@ -74,6 +74,10 @@ tooltip {
 #cpu {
   color: @blue;
   border-radius: 1rem 0 0 1rem;
+}
+
+#pulseaudio {
+  color: @yellow;
 }
 
 
