@@ -1,0 +1,43 @@
+# Penumbra v2 -- Alacritty Color Scheme
+# Theme: penumbra_dark+
+# Mode: dark, Tier: contrast_plus
+
+[colors.primary]
+background = "#1d2024"
+foreground = "#999999"
+
+[colors.cursor]
+text = "#1d2024"
+cursor = "#efe8dd"
+
+[colors.selection]
+text = "#999999"
+background = "#292b30"
+
+[colors.search.matches]
+foreground = "#bab8b4"
+background = "#6c492a"
+
+[colors.search.focused_match]
+foreground = "#bab8b4"
+background = "#885a2d"
+
+[colors.normal]
+black   = "#131418"
+red     = "#cd6584"
+green   = "#81a026"
+yellow  = "#c68237"
+blue    = "#008ccd"
+magenta = "#917bbf"
+cyan    = "#009989"
+white   = "#efe8dd"
+
+[colors.bright]
+black   = "#5b5d62"
+red     = "#cd6584"
+green   = "#81a026"
+yellow  = "#c68237"
+blue    = "#008ccd"
+magenta = "#917bbf"
+cyan    = "#009989"
+white   = "#fff6e9"
